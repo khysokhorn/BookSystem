@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "BookSystem.IdentityService.Domain.Shared": {
+      "path": "src/BookSystem.IdentityService.Domain.Shared/BookSystem.IdentityService.Domain.Shared.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.Domain": {
+      "path": "src/BookSystem.IdentityService.Domain/BookSystem.IdentityService.Domain.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.Application.Contracts": {
+      "path": "src/BookSystem.IdentityService.Application.Contracts/BookSystem.IdentityService.Application.Contracts.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.Application": {
+      "path": "src/BookSystem.IdentityService.Application/BookSystem.IdentityService.Application.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.EntityFrameworkCore": {
+      "path": "src/BookSystem.IdentityService.EntityFrameworkCore/BookSystem.IdentityService.EntityFrameworkCore.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.MongoDB": {
+      "path": "src/BookSystem.IdentityService.MongoDB/BookSystem.IdentityService.MongoDB.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.HttpApi": {
+      "path": "src/BookSystem.IdentityService.HttpApi/BookSystem.IdentityService.HttpApi.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.HttpApi.Client": {
+      "path": "src/BookSystem.IdentityService.HttpApi.Client/BookSystem.IdentityService.HttpApi.Client.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.IdentityService.TestBase": {
+      "path": "test/BookSystem.IdentityService.TestBase/BookSystem.IdentityService.TestBase.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.IdentityService.EntityFrameworkCore.Tests": {
+      "path": "test/BookSystem.IdentityService.EntityFrameworkCore.Tests/BookSystem.IdentityService.EntityFrameworkCore.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.IdentityService.MongoDB.Tests": {
+      "path": "test/BookSystem.IdentityService.MongoDB.Tests/BookSystem.IdentityService.MongoDB.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.IdentityService.Domain.Tests": {
+      "path": "test/BookSystem.IdentityService.Domain.Tests/BookSystem.IdentityService.Domain.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.IdentityService.Application.Tests": {
+      "path": "test/BookSystem.IdentityService.Application.Tests/BookSystem.IdentityService.Application.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.IdentityService.HttpApi.Host": {
+      "path": "host/BookSystem.IdentityService.HttpApi.Host/BookSystem.IdentityService.HttpApi.Host.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.IdentityService.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/BookSystem.IdentityService.HttpApi.Client.ConsoleTestApp/BookSystem.IdentityService.HttpApi.Client.ConsoleTestApp.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.IdentityService.IdentityServer": {
+      "path": "host/BookSystem.IdentityService.IdentityServer/BookSystem.IdentityService.IdentityServer.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.IdentityService.Host.Shared": {
+      "path": "host/BookSystem.IdentityService.Host.Shared/BookSystem.IdentityService.Host.Shared.abppkg.json",
+      "folder": "host"
+    }
+  }
+}

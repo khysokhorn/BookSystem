@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "BookSystem.SaaS.Domain.Shared": {
+      "path": "src/BookSystem.SaaS.Domain.Shared/BookSystem.SaaS.Domain.Shared.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.Domain": {
+      "path": "src/BookSystem.SaaS.Domain/BookSystem.SaaS.Domain.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.Application.Contracts": {
+      "path": "src/BookSystem.SaaS.Application.Contracts/BookSystem.SaaS.Application.Contracts.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.Application": {
+      "path": "src/BookSystem.SaaS.Application/BookSystem.SaaS.Application.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.EntityFrameworkCore": {
+      "path": "src/BookSystem.SaaS.EntityFrameworkCore/BookSystem.SaaS.EntityFrameworkCore.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.MongoDB": {
+      "path": "src/BookSystem.SaaS.MongoDB/BookSystem.SaaS.MongoDB.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.HttpApi": {
+      "path": "src/BookSystem.SaaS.HttpApi/BookSystem.SaaS.HttpApi.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.HttpApi.Client": {
+      "path": "src/BookSystem.SaaS.HttpApi.Client/BookSystem.SaaS.HttpApi.Client.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.SaaS.TestBase": {
+      "path": "test/BookSystem.SaaS.TestBase/BookSystem.SaaS.TestBase.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.SaaS.EntityFrameworkCore.Tests": {
+      "path": "test/BookSystem.SaaS.EntityFrameworkCore.Tests/BookSystem.SaaS.EntityFrameworkCore.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.SaaS.MongoDB.Tests": {
+      "path": "test/BookSystem.SaaS.MongoDB.Tests/BookSystem.SaaS.MongoDB.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.SaaS.Domain.Tests": {
+      "path": "test/BookSystem.SaaS.Domain.Tests/BookSystem.SaaS.Domain.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.SaaS.Application.Tests": {
+      "path": "test/BookSystem.SaaS.Application.Tests/BookSystem.SaaS.Application.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.SaaS.HttpApi.Host": {
+      "path": "host/BookSystem.SaaS.HttpApi.Host/BookSystem.SaaS.HttpApi.Host.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.SaaS.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/BookSystem.SaaS.HttpApi.Client.ConsoleTestApp/BookSystem.SaaS.HttpApi.Client.ConsoleTestApp.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.SaaS.IdentityServer": {
+      "path": "host/BookSystem.SaaS.IdentityServer/BookSystem.SaaS.IdentityServer.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.SaaS.Host.Shared": {
+      "path": "host/BookSystem.SaaS.Host.Shared/BookSystem.SaaS.Host.Shared.abppkg.json",
+      "folder": "host"
+    }
+  }
+}

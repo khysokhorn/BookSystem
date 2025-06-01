@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <RootNamespace>BookSystem.IdentityService</RootNamespace>
+        <PreserveCompilationReferences>true</PreserveCompilationReferences>
+        <UserSecretsId>BookSystem.IdentityService-c2d31439-b723-48e2-b061-5ebd7aeb6010</UserSecretsId>
+        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+        <DockerfileContext>..\..\..\..</DockerfileContext>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.21.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\..\..\shared\BookSystem.Microservice.Shared\BookSystem.Microservice.Shared.csproj" />
+        <ProjectReference Include="..\..\..\..\shared\BookSystem.ServiceDefaults\BookSystem.ServiceDefaults.csproj" />
+        <ProjectReference Include="..\..\..\administration\src\BookSystem.Administration.EntityFrameworkCore\BookSystem.Administration.EntityFrameworkCore.csproj" />
+        <ProjectReference Include="..\..\..\saas\src\BookSystem.SaaS.EntityFrameworkCore\BookSystem.SaaS.EntityFrameworkCore.csproj" />
+        <ProjectReference Include="..\..\src\BookSystem.IdentityService.HttpApi\BookSystem.IdentityService.HttpApi.csproj" />
+        <ProjectReference Include="..\..\src\BookSystem.IdentityService.Application\BookSystem.IdentityService.Application.csproj" />
+        <ProjectReference Include="..\..\src\BookSystem.IdentityService.EntityFrameworkCore\BookSystem.IdentityService.EntityFrameworkCore.csproj" />
+    </ItemGroup></Project>

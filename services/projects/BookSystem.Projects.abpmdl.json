@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "BookSystem.Projects.Domain.Shared": {
+      "path": "src/BookSystem.Projects.Domain.Shared/BookSystem.Projects.Domain.Shared.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.Domain": {
+      "path": "src/BookSystem.Projects.Domain/BookSystem.Projects.Domain.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.Application.Contracts": {
+      "path": "src/BookSystem.Projects.Application.Contracts/BookSystem.Projects.Application.Contracts.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.Application": {
+      "path": "src/BookSystem.Projects.Application/BookSystem.Projects.Application.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.EntityFrameworkCore": {
+      "path": "src/BookSystem.Projects.EntityFrameworkCore/BookSystem.Projects.EntityFrameworkCore.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.MongoDB": {
+      "path": "src/BookSystem.Projects.MongoDB/BookSystem.Projects.MongoDB.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.HttpApi": {
+      "path": "src/BookSystem.Projects.HttpApi/BookSystem.Projects.HttpApi.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.HttpApi.Client": {
+      "path": "src/BookSystem.Projects.HttpApi.Client/BookSystem.Projects.HttpApi.Client.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Projects.TestBase": {
+      "path": "test/BookSystem.Projects.TestBase/BookSystem.Projects.TestBase.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Projects.EntityFrameworkCore.Tests": {
+      "path": "test/BookSystem.Projects.EntityFrameworkCore.Tests/BookSystem.Projects.EntityFrameworkCore.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Projects.MongoDB.Tests": {
+      "path": "test/BookSystem.Projects.MongoDB.Tests/BookSystem.Projects.MongoDB.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Projects.Domain.Tests": {
+      "path": "test/BookSystem.Projects.Domain.Tests/BookSystem.Projects.Domain.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Projects.Application.Tests": {
+      "path": "test/BookSystem.Projects.Application.Tests/BookSystem.Projects.Application.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Projects.HttpApi.Host": {
+      "path": "host/BookSystem.Projects.HttpApi.Host/BookSystem.Projects.HttpApi.Host.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.Projects.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/BookSystem.Projects.HttpApi.Client.ConsoleTestApp/BookSystem.Projects.HttpApi.Client.ConsoleTestApp.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Projects.IdentityServer": {
+      "path": "host/BookSystem.Projects.IdentityServer/BookSystem.Projects.IdentityServer.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.Projects.Host.Shared": {
+      "path": "host/BookSystem.Projects.Host.Shared/BookSystem.Projects.Host.Shared.abppkg.json",
+      "folder": "host"
+    }
+  }
+}

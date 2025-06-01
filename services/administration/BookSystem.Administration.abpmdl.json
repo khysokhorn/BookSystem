@@ -1,0 +1,79 @@
+{
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {},
+      "host": {}
+    }
+  },
+  "packages": {
+    "BookSystem.Administration.Domain.Shared": {
+      "path": "src/BookSystem.Administration.Domain.Shared/BookSystem.Administration.Domain.Shared.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.Domain": {
+      "path": "src/BookSystem.Administration.Domain/BookSystem.Administration.Domain.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.Application.Contracts": {
+      "path": "src/BookSystem.Administration.Application.Contracts/BookSystem.Administration.Application.Contracts.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.Application": {
+      "path": "src/BookSystem.Administration.Application/BookSystem.Administration.Application.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.EntityFrameworkCore": {
+      "path": "src/BookSystem.Administration.EntityFrameworkCore/BookSystem.Administration.EntityFrameworkCore.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.MongoDB": {
+      "path": "src/BookSystem.Administration.MongoDB/BookSystem.Administration.MongoDB.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.HttpApi": {
+      "path": "src/BookSystem.Administration.HttpApi/BookSystem.Administration.HttpApi.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.HttpApi.Client": {
+      "path": "src/BookSystem.Administration.HttpApi.Client/BookSystem.Administration.HttpApi.Client.abppkg.json",
+      "folder": "src"
+    },
+    "BookSystem.Administration.TestBase": {
+      "path": "test/BookSystem.Administration.TestBase/BookSystem.Administration.TestBase.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Administration.EntityFrameworkCore.Tests": {
+      "path": "test/BookSystem.Administration.EntityFrameworkCore.Tests/BookSystem.Administration.EntityFrameworkCore.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Administration.MongoDB.Tests": {
+      "path": "test/BookSystem.Administration.MongoDB.Tests/BookSystem.Administration.MongoDB.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Administration.Domain.Tests": {
+      "path": "test/BookSystem.Administration.Domain.Tests/BookSystem.Administration.Domain.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Administration.Application.Tests": {
+      "path": "test/BookSystem.Administration.Application.Tests/BookSystem.Administration.Application.Tests.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Administration.HttpApi.Host": {
+      "path": "host/BookSystem.Administration.HttpApi.Host/BookSystem.Administration.HttpApi.Host.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.Administration.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/BookSystem.Administration.HttpApi.Client.ConsoleTestApp/BookSystem.Administration.HttpApi.Client.ConsoleTestApp.abppkg.json",
+      "folder": "test"
+    },
+    "BookSystem.Administration.IdentityServer": {
+      "path": "host/BookSystem.Administration.IdentityServer/BookSystem.Administration.IdentityServer.abppkg.json",
+      "folder": "host"
+    },
+    "BookSystem.Administration.Host.Shared": {
+      "path": "host/BookSystem.Administration.Host.Shared/BookSystem.Administration.Host.Shared.abppkg.json",
+      "folder": "host"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "BookSystem.IdentityService": {
+      "path": "BookSystem.IdentityService.abpmdl.json"
+    }
+  }
+}

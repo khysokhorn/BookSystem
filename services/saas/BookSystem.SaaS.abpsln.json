@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "BookSystem.SaaS": {
+      "path": "BookSystem.SaaS.abpmdl.json"
+    }
+  }
+}

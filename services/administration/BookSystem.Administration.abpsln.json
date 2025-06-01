@@ -1,0 +1,7 @@
+{
+  "modules": {
+    "BookSystem.Administration": {
+      "path": "BookSystem.Administration.abpmdl.json"
+    }
+  }
+}
